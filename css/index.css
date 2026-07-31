@@ -1,0 +1,180 @@
+@charset "UTF-8";
+
+/***************
+  main
+****************/
+
+main {
+  margin: 0 auto 100px;
+  max-width: 1000px;
+  padding: 20px;
+  overflow: hidden;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+@media (min-width: 768px) {
+  h2 {
+    text-align: left;
+  }
+}
+/*
+h3 {
+  margin-top: 0;
+  font-size: 16px;
+  font-weight: normal;
+}
+*/
+
+/* product */
+
+@media (min-width: 768px) {
+  .product {
+    float: left;
+    width: 100%;
+    margin: 0 0 0 -400px;
+  }
+  .product .productList, .product h2, .product .moreLink {
+    margin-left: 400px;
+  }
+}
+
+.product .productList li {
+  margin-bottom: 40px;
+  list-style-type: none;
+}
+
+@media (min-width: 768px) {
+  .product .productList li {
+    overflow: hidden;
+    margin-bottom: 20px;
+  }
+}
+
+.product .productList li .image {
+  margin-bottom: 10px;
+}
+
+@media (min-width: 768px) {
+  .product .productList li .image {
+    float: left;
+    margin-right: 30px;
+    margin-bottom: 0;
+  }
+}
+
+.product .productList li .image img {
+  width: 100%;
+  margin: 0;
+}
+
+@media (min-width: 768px) {
+  .product .productList li .image img {
+    width: 200px;
+  }
+}
+
+.product .productList li .info {
+  margin-bottom: 10px;
+}
+
+/* news */
+
+@media (min-width: 768px) {
+  .news {
+    float: right;
+    width: 300px;
+  }
+}
+
+.news .newsList li {
+  margin-bottom: 30px;
+  list-style-type: none;
+}
+
+section {
+  margin-right: 0;
+}
+
+.newsList li h3 {
+  font-size: 16px;
+  margin-top: 0;
+}
+
+.newsList li .date {
+  color: #aaa;
+}
+
+.moreLink {
+  border: 1px solid #90BE59;
+  display: block;
+  padding: 10px;
+  color: #90BE59;
+  text-align: center;
+  text-decoration: none;
+}
+
+.moreLink:hover {
+  background: #90BE59;
+  color: #ffffff;
+}
+
+/***************
+  footer
+****************/
+
+/* contact */
+
+.contact {
+  background: #fafafa;
+  padding: 50px 20px;
+}
+
+@media (min-width: 768px) {
+  .contact {
+    padding: 50px 0;
+  }
+}
+
+.contact h2 {
+  text-align: center;
+}
+
+.contact form {
+  margin: 30px auto 0;
+  max-width: 600px;
+}
+
+.contact form p:last-child {
+  margin: 0 auto;
+  text-align: center;
+}
+
+input[type="text"], input[type="email"], select {
+  padding: 10px;
+  width: 100%;
+  font-size: 16px;
+}
+
+textarea {
+  padding: 10px;
+  width: 100%;
+  height: 80px;
+  font-size: 16px;
+}
+
+input[type="submit"] {
+  padding: 8px 50px;
+  font-size: 16px;
+  background-color: #90BE59;
+  border: none;
+  border-radius: 3px;
+  color: #ffffff;
+}
+
+.contact form span.required {
+  color: #ff3300;
+  font-size: 12px;
+}

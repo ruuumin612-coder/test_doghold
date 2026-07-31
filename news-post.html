@@ -1,0 +1,113 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>DOG HOLD - イベントニュース</title>
+  <link rel="shortcut icon" type="image/x-icon" href="images/topicon.png">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/news-post.css">
+</head>
+<body>
+  <!-- 共通ヘッダー -->
+  <header>
+    <div class="headerContent">
+      <div class="logo"><a href="index.html"><img src="images/logo_dog.jpg" alt="株式会社 DOG HOLD"></a></div>
+    </div>
+    <nav class="globalNavigation">
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li class="current"><a href="news.html">ニュース</a></li>
+        <li><a href="product.html">製品一覧</a></li>
+        <li><a href="company.html">会社情報</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- おわり／共通ヘッダー -->
+  <!-- メインコンテンツ -->
+  <main class="news-post">
+    <article class="news">
+      <h1 class="news-title">DOG HOLD[ALL in for シニア]の発売イベントを行います</h1>
+      <p class="date"><time datetime="2026-05-12">2026年5月12日</time></p>
+      <div class="news-contents">
+        <div><img src="images/topimage_003.jpg" alt="SPORTIA α を付けて運動する女性の写真"></div>
+        <h2>DOG HOLD[ALL in for シニア]の発売イベントについて</h2>
+        <p>高い防水性能、長時間使用できるバッテリー持続時間、ストレスを感じさせない処理能力を備え、充実したアプリ群を揃えた高機能スポーツウォッチ「SPORTIA α」が登場します。その登場を記念して、発売前日デビューイベントを開催します。「SPORTIA α」の驚くようなパフォーマンスを発売前に体験できるチャンスです！</p>
+        <p>イベント会場の確認、参加申し込みは<a href="#">こちら</a></p>
+      </div>
+    </article>
+    <section class="news-side">
+      <h2>最新のニュース</h2>
+      <div class="news-list">
+        <ul>
+          <li>
+            <h3 class="list-title">「DOG HOLD [All in]」がベストドッグフード部門で金賞を獲得しました</h3>
+            <p class="date"><time datetime="2026-06-03">2026年6月3日</time></p>
+          </li>
+          <li>
+            <h3 class="list-title">「DOG HOLD [All in for シニア]の発売に先駆けてTVCMが公開されました</h3>
+            <p class="date"><time datetime="2025-11-12">2025年11月12日</time></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <!-- おわり／メインコンテンツ -->
+  <!-- 共通フッター -->
+  <footer>
+    <div class="siteLinks">
+      <div class="inner">
+        <div class="logo"><img src="images/footerlogo_square.png" alt="株式会社 DOG HOLD"></div>
+        <div class="linkList">
+          <dl>
+            <dt><a href="index.html">ホーム</a></dt>
+            <dd><a href="index.html#contact">お問い合わせ</a></dd>
+          </dl>
+          <dl>
+            <dt><a href="news.html">ニュース</a></dt>
+            <dd><a href="news.html#2026">2026年</a></dd>
+            <dd><a href="news.html#2025">2025年</a></dd>
+          </dl>
+          <dl>
+            <dt><a href="product.html">製品一覧</a></dt>
+            <dd><a href="product.html#allin">DOGHOLD[ALL in]</a></dd>
+            <dd><a href="product.html#allin_for_s">DOGHOLD[ALL in for シニア]</a></dd>
+          </dl>
+          <dl>
+            <dt><a href="company.html">会社情報</a></dt>
+            <dd><a href="company.html#vision">ビジョン</a></dd>
+            <dd><a href="company.html#access">アクセス</a></dd>
+            <dd><a href="company.html#detail">会社概要</a></dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+    <p><small class="copyright"> Copyright (C) 2025-2026 DOG HOLD.Co.,Ltd. All Rights Reserved.</small></p>
+  </footer>
+  <!-- おわり／共通フッター -->
+  <!-- 上に戻るボタン -->
+  <a href="#" id="gototop" class="gototop" data-scroll>^</a>
+
+  <!-- jQuery http://jquery.com/download/ -->
+  <script type="text/javascript" src="js/jquery-2.2.3.min.js"></script>
+  <!-- スムーズスクロール https://github.com/cferdinandi/smooth-scroll-->
+  <script type="text/javascript" src="js/smooth-scroll.js"></script>
+
+  <script>
+  $(function(){
+
+    /* スムーススクロールの初期化処理 */
+    smoothScroll.init();
+
+    /* トップへ戻るボタンの表示処理 */
+    $(window).scroll(function () {
+      if ($(window).scrollTop() > 200) {
+        $('#gototop').fadeIn('slow');
+      } else {
+        $('#gototop').fadeOut('slow');
+      }
+    });
+  });
+  </script>
+</body>
+</html>

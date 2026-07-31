@@ -1,0 +1,130 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>DOG HOLD - DOG HOLD [All in]</title>
+  <link rel="shortcut icon" type="image/x-icon" href="images/topicon.png">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/product-post.css">
+</head>
+
+<body>
+  <!-- 共通ヘッダー -->
+  <header>
+    <div class="headerContent">
+      <div class="logo"><a href="index.html"><img src="images/logo_dog.jpg" alt="株式会社 DOG HOLD"></a></div>
+    </div>
+    <nav class="globalNavigation">
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="news.html">ニュース</a></li>
+        <li class="current"><a href="product.html">製品一覧</a></li>
+        <li><a href="company.html">会社情報</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- おわり／共通ヘッダー -->
+  <!-- メインコンテンツ -->
+  <main class="product-post">
+    <div class="product-photo">
+      <img src="images/food_s02.jpg" alt="DOG HOLD [All in forシニア]の画像" class="border">
+    </div>
+    <div class="product-info">
+      <h2 class="product-title"><span>DOG HOLD</span><br>
+        DOG HOLD [All in forシニア]<br>
+      シニア犬用</h2>
+      <p>¥4,000-（税別）/2kg</p>
+    <!-- <h3></h3>
+      <ul class="color-list">
+        <li class="blue"></li>
+        <li class="yellow"></li>
+        <li class="green"></li>
+      </ul>
+　　オフ -->    
+      <p>シニア犬用ドッグフード。噛む力が弱くなってきた子でも水ですぐにふやけるよう徹底的に研究しました。香りも美味しく安心して与えられる健やかなご飯です。</p>
+      <ul class="features">
+        <li>消化吸収の良い肉や魚をふんだんに使用。</li>
+          <li>ぬるま湯ですぐに柔らかくなるよう研究しました。</li>
+          <li>ペット栄養学の研究に基づいて作られています。</li>
+      </ul>
+      <h3>スペック</h3>
+      <table class="spec-list">
+          <tr>
+              <th>肉原材料の量</th>
+              <td>85%</td>
+          </tr>
+          <tr>
+              <th>粗たんぱく質</th>
+              <td>38%~40%</td>
+          </tr>
+          <tr>
+              <th>使用している動物原材料の種類</th>
+              <td>6</td>
+          </tr>
+		  <tr>
+              <th>炭水化物量</th>
+              <td>20%以下</td>
+          </tr>
+      </table>
+      <div class="cart">カートに追加する</div>
+    </div>
+  </main>
+  <!-- おわり／メインコンテンツ -->
+  <!-- 共通フッター -->
+  <footer>
+    <div class="siteLinks">
+      <div class="inner">
+        <div class="logo"><img src="images/footerlogo_square.png" alt="株式会社 DOG HOLD"></div>
+        <div class="linkList">
+          <dl>
+            <dt><a href="index.html">ホーム</a></dt>
+            <dd><a href="index.html#contact">お問い合わせ</a></dd>
+          </dl>
+          <dl>
+            <dt><a href="news.html">ニュース</a></dt>
+            <dd><a href="news.html#2026">2026年</a></dd>
+            <dd><a href="news.html#2025">2025年</a></dd>
+          </dl>
+          <dl>
+            <dt><a href="product.html">製品一覧</a></dt>
+            <dd><a href="product.html#allin">DOGHOLD[ALL in]</a></dd>
+            <dd><a href="product.html#allin_for_s">DOGHOLD[ALL in for シニア]</a></dd>
+          </dl>
+          <dl>
+            <dt><a href="company.html">会社情報</a></dt>
+            <dd><a href="company.html#vision">ビジョン</a></dd>
+            <dd><a href="company.html#access">アクセス</a></dd>
+            <dd><a href="company.html#detail">会社概要</a></dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+    <p><small class="copyright"> Copyright (C) 2025-2026 DOG HOLD.Co.,Ltd. All Rights Reserved.</small></p>
+  </footer>
+  <!-- おわり／共通フッター -->
+  <!-- 上に戻るボタン -->
+  <a href="#" id="gototop" class="gototop" data-scroll>^</a>
+
+  <!-- jQuery http://jquery.com/download/ -->
+  <script type="text/javascript" src="js/jquery-2.2.3.min.js"></script>
+  <!-- スムーズスクロール https://github.com/cferdinandi/smooth-scroll-->
+  <script type="text/javascript" src="js/smooth-scroll.js"></script>
+
+  <script>
+    $(function() {
+
+      /* スムーススクロールの初期化処理 */
+      smoothScroll.init();
+
+      /* トップへ戻るボタンの表示処理 */
+      $(window).scroll(function() {
+        if ($(window).scrollTop() > 200) {
+          $('#gototop').fadeIn('slow');
+        } else {
+          $('#gototop').fadeOut('slow');
+        }
+      });
+    });
+  </script>
+</body></html>
