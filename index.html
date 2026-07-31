@@ -1,0 +1,198 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>DOG HOLD - 愛犬の為の健康なご飯</title>
+  <link rel="shortcut icon" type="image/x-icon" href="images/topicon.png">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/index.css">
+  <!-- カルーセルモジュール用CSS：トップのみ -->
+  <link rel="stylesheet" type="text/css" href="js/slick/slick.css">
+  <link rel="stylesheet" type="text/css" href="js/slick/slick-theme.css">
+</head>
+
+<body>
+  <!-- 共通ヘッダー -->
+  <header>
+    <div class="headerContent">
+      <div class="logo"><a href="index.html"><img src="images/logo_dog.jpg" alt="株式会社 DOG HOLD"></a></div>
+    </div>
+    <nav class="globalNavigation">
+      <ul>
+        <li class="current"><a href="index.html">ホーム</a></li>
+        <li><a href="news.html">ニュース</a></li>
+        <li><a href="product.html">製品一覧</a></li>
+        <li><a href="company.html">会社情報</a></li>
+      </ul>
+    </nav>
+    <!-- カルーセルモジュール：トップのみ -->
+    <!-- 6-1P -->
+    <div class="mainImage">
+      <div class="imageScroll">
+        <div><img src="images/topimage_001.jpg" alt="ドッグフードのイメージ画像"></div>
+        <div><img src="images/topimage_002.jpg" alt="海背景の犬の画像"></div>
+        <div><img src="images/topimage_003.jpg" alt="犬がご飯を食べている画像"></div>
+      </div>
+    </div>
+    <!-- /6-1P -->
+    <!-- おわり／カルーセルモジュール：トップのみ -->
+  </header>
+  <!-- おわり／共通ヘッダー -->
+  <!-- メインコンテンツ -->
+  <main>
+    <section class="product">
+      <h2>製品情報</h2>
+      <ul class="productList">
+        <li class="new">
+          <div class="image">
+            <img src="images/food_s01.jpg" alt="DOG HOLD" class="border">
+          </div>
+          <div class="info">
+            <h3>DOG HOLD [All in]</h3>
+            <p class="summary">高機能ドッグフード。涙やけが気になる子に最適です。</p>
+            <p class="readMore"><a href="product.html#01">詳しくみる</a></p>
+          </div>
+        </li>
+        <li class="new">
+          <div class="image">
+            <img src="images/food_s02.jpg" alt="DOG HOLD [All in forシニア]" class="border">
+          </div>
+          <div class="info">
+            <h3>DOG HOLD [All in forシニア]</h3>
+            <p class="summary">シニア犬に最適です。</p>
+            <p class="readMore"><a href="product.html#01">詳しくみる</a></p>
+          </div>
+        </li>
+      </ul>
+      <div><a href="product.html" class="moreLink">製品一覧をみる</a></div>
+    </section>
+    <section class="news">
+      <h2>最新のニュース</h2>
+      <ul class="newsList">
+        <!-- 6-2P -->
+        <li class="new">
+          <h3>高機能DOGFOOD[ALL in for シニア]の発売イベントを行います</h3>
+          <p class="date"><time datetime="2026-05-12">2026年5月12日</time></p>
+          <p class="readMore"><a href="news.html#news20260512_01">詳しくみる</a></p>
+        </li>
+        <!-- /6-2P -->
+        <!-- 6-2R -->
+        <li class="new">
+          <h3>「DOG HOLD [All in]」がベストドッグフード部門で金賞を獲得しました</h3>
+          <p class="date"><time datetime="2025-06-03">2025年6月3日</time></p>
+          <p class="readMore"><a href="news.html#news20250603_01">詳しくみる</a></p>
+        </li>
+        <!-- /6-2R -->
+      </ul>
+      <div><a href="news.html" class="moreLink">すべてのお知らせをみる</a></div>
+    </section>
+  </main>
+  <!-- おわり／メインコンテンツ -->
+  <!-- 共通フッター -->
+  <footer>
+    <!-- お問い合わせフォーム：トップのみ -->
+    <section class="contact" id="contact">
+      <div class="inner">
+        <h2>お問い合わせ</h2>
+        <form action="">
+          <!-- 7-1P -->
+          <!-- 7-2P -->
+          <p><label for="name-field">お名前
+              <!-- 7-8R --><span class="required"> *必須</span><!-- /7-8R --></label><br>
+            <input type="text" name="name" id="name-field" placeholder="例）日本 太郎" required></p>
+          <!-- /7-2P -->
+          <!-- 7-2R -->
+          <p><label for="email-field">メールアドレス
+              <!-- 7-8R --><span class="required"> *必須</span><!-- /7-8R --></label><br>
+            <input type="email" name="email" id="email-field" placeholder="例）sample@example.com" required></p>
+          <!-- /7-2R -->
+          <!-- 7-3P -->
+          <p><label for="select-field">お問い合わせの種類</label><br>
+            <select name="select" id="select">
+              <option value="">選択してください</option>
+              <option value="製品について">製品について</option>
+              <option value="修理・交換">修理・交換</option>
+              <option value="その他">その他</option>
+            </select>
+          </p>
+          <!-- /7-3P -->
+          <!-- /7-3R -->
+          <p><label for="comment">内容（1000文字以内）</label><br>
+            <textarea name="comment" id="comment"></textarea></p>
+          <!-- /7-3R -->
+          <!-- 7-4P -->
+          <p class="buttonArea">
+            <input type="submit" name="submit" value="送信する" id="submit">
+          </p>
+          <!-- /7-4P -->
+        </form><!-- /7-1P -->
+      </div>
+    </section>
+    <!-- おわり／お問い合わせフォーム：トップのみ -->
+    <div class="siteLinks">
+      <div class="inner">
+        <div class="logo"><img src="images/footerlogo_square.png" alt="株式会社 DOG HOLD"></div>
+        <div class="linkList">
+          <dl>
+            <dt><a href="index.html">ホーム</a></dt>
+            <dd><a href="index.html#contact">お問い合わせ</a></dd>
+          </dl>
+          <dl>
+            <dt><a href="news.html">ニュース</a></dt>
+            <dd><a href="news.html#2021">2026年</a></dd>
+            <dd><a href="news.html#2020">2025年</a></dd>
+          </dl>
+          <dl>
+            <dt><a href="product.html">製品一覧</a></dt>
+            <dd><a href="product.html#allin">DOGHOLD[ALL in]</a></dd>
+            <dd><a href="product.html#allin_for_s">DOGHOLD[ALL in for シニア]</a></dd>
+          </dl>
+          <dl>
+            <dt><a href="company.html">会社情報</a></dt>
+            <dd><a href="company.html#vision">ビジョン</a></dd>
+            <dd><a href="company.html#access">アクセス</a></dd>
+            <dd><a href="company.html#detail">会社概要</a></dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+    <p><small class="copyright"> Copyright (C) 2025-2026 DOG HOLD.Co.,Ltd. All Rights Reserved.</small></p>
+  </footer>
+  <!-- おわり／共通フッター -->
+  <!-- 上に戻るボタン -->
+  <a href="#" id="gototop" class="gototop" data-scroll>^</a>
+
+  <!-- 6-1P -->
+  <script type="text/javascript" src="js/jquery-2.2.3.min.js"></script>
+  <script type="text/javascript" src="js/slick/slick.min.js"></script>
+  <script type="text/javascript" src="js/smooth-scroll.js"></script>
+  <script>
+    $(function() {
+      $('.imageScroll').slick({
+        autoplay: true,
+        autoplaySpeed: 4000,
+        dots: true,
+        infinite: true,
+        speed: 500,
+        fade: true,
+        cssEase: 'linear',
+      });
+
+      smoothScroll.init();
+
+      $(window).scroll(function() {
+        if ($(window).scrollTop() > 200) {
+          $('#gototop').fadeIn('slow');
+        } else {
+          $('#gototop').fadeOut('slow');
+        }
+      });
+    });
+
+  </script>
+  <!-- /6-1P -->
+</body>
+
+</html>
